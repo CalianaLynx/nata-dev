@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Dh70mKcVt9sNn5v5jYWvXA1d2sFZonlE2ag/Yklj3Go=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/ https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' data: blob: https://script.google.com https://script.googleusercontent.com https://open.er-api.com https://api.coingecko.com https://cdn.jsdelivr.net; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RTYRfdlZCdwjgzOWCY4BEEUjhLNTQdM6wb6eKVGqjc4=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/ https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' data: blob: https://script.google.com https://script.googleusercontent.com https://open.er-api.com https://api.coingecko.com https://cdn.jsdelivr.net; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -427,12 +427,13 @@ const CH=/-dev(\/|$)/i.test(location.pathname)||/[?&]ch=dev\b/.test(location.sea
 const SK=k=>CH?k.replace(/^dompetku-/,'dompetku-dev-'):k;
 const LOC='en-ID';
 
-const APP_VER=72; // nomor build internal, dipakai untuk membandingkan versi
-const APP_NAME='0.4.5'; // nama versi yang tampil (ditentukan pemilik app)
-const VER_NAMES={31:'0.1.5.1',32:'0.1.5.2',33:'0.1.5.3',34:'0.1.6',35:'0.1.6.1',36:'0.1.7',37:'0.1.8',38:'0.1.8.1',39:'0.1.8.2',40:'0.1.8.3',41:'0.1.8.4',42:'0.1.9',43:'0.1.9.2',44:'0.2',45:'0.2.1',46:'0.2.2',47:'0.2.3',48:'0.2.3.1',49:'0.2.3.2',50:'0.2.4',51:'0.2.5',52:'0.2.6',53:'0.2.7',54:'0.2.7.1',55:'0.2.8',56:'0.2.8.1',57:'0.3',58:'0.3.1',59:'0.3.2',60:'0.3.4',61:'0.3.5',62:'0.3.5.1',63:'0.3.6',64:'0.3.7',65:'0.3.7.1',66:'0.4',67:'0.4.1',68:'0.4.2',69:'0.4.2.1',70:'0.4.3',71:'0.4.4',72:'0.4.5'}; // build → nama versi; build lama tampil sebagai angka
+const APP_VER=73; // nomor build internal, dipakai untuk membandingkan versi
+const APP_NAME='0.4.5.1'; // nama versi yang tampil (ditentukan pemilik app)
+const VER_NAMES={31:'0.1.5.1',32:'0.1.5.2',33:'0.1.5.3',34:'0.1.6',35:'0.1.6.1',36:'0.1.7',37:'0.1.8',38:'0.1.8.1',39:'0.1.8.2',40:'0.1.8.3',41:'0.1.8.4',42:'0.1.9',43:'0.1.9.2',44:'0.2',45:'0.2.1',46:'0.2.2',47:'0.2.3',48:'0.2.3.1',49:'0.2.3.2',50:'0.2.4',51:'0.2.5',52:'0.2.6',53:'0.2.7',54:'0.2.7.1',55:'0.2.8',56:'0.2.8.1',57:'0.3',58:'0.3.1',59:'0.3.2',60:'0.3.4',61:'0.3.5',62:'0.3.5.1',63:'0.3.6',64:'0.3.7',65:'0.3.7.1',66:'0.4',67:'0.4.1',68:'0.4.2',69:'0.4.2.1',70:'0.4.3',71:'0.4.4',72:'0.4.5',73:'0.4.5.1'}; // build → nama versi; build lama tampil sebagai angka
 const vName=b=>VER_NAMES[b]||String(b);
 // Catatan per versi. Tambahkan entri baru di paling atas setiap rilis, dan naikkan APP_VER.
-const WHATSNEW={"72":["New: Nata spots payments that come back every month, such as subscriptions, and offers to add them as a bill. Tap Not a bill and it won't ask again.", "Tap a category on Home to see its transactions. Activity can now be filtered by category and by account.", "New: Money flow on Home shows where this period's income went, from savings and spending to what is left over.", "The eye button is now at the top of every screen and hides amounts everywhere. Forms, reports and split bills you share still show the real numbers.", "Scan receipt: a receipt is now logged as one transaction with the final total. Items, discounts, tax and the payment line are no longer listed as separate transactions.", "The receipt is cut out of the photo, straightened and read again larger, so small print and long receipts read better.", "The total is checked against the payment, the change and the sum of the items. When they don\'t agree, Nata asks you to check the amount.", "Split bill: discounts printed under each item, weighed items and free items are read correctly."],
+const WHATSNEW={"73":["Fixed: a bank or Apple email that Gmail put in Spam could be skipped without a word. If its sender can't be confirmed, it now waits in Needs review.", "Apple receipts in the newer layout, such as subscription renewals, are now logged automatically.", "The email fix needs the new Apps Script code. Copy it from Automatic logging in Settings, replace the old code, then choose New version under Manage deployments. Your address and Shortcuts stay the same."],
+"72":["New: Nata spots payments that come back every month, such as subscriptions, and offers to add them as a bill. Tap Not a bill and it won't ask again.", "Tap a category on Home to see its transactions. Activity can now be filtered by category and by account.", "New: Money flow on Home shows where this period's income went, from savings and spending to what is left over.", "The eye button is now at the top of every screen and hides amounts everywhere. Forms, reports and split bills you share still show the real numbers.", "Scan receipt: a receipt is now logged as one transaction with the final total. Items, discounts, tax and the payment line are no longer listed as separate transactions.", "The receipt is cut out of the photo, straightened and read again larger, so small print and long receipts read better.", "The total is checked against the payment, the change and the sum of the items. When they don\'t agree, Nata asks you to check the amount.", "Split bill: discounts printed under each item, weighed items and free items are read correctly."],
 "71":["New: automatic backup to your own Google Drive, once a day when you open Nata and something changed. The whole file is locked with a PIN. Turn it on in Settings.", "Drive backup needs the new Apps Script code. The steps are on the same screen, and your inbox address stays the same.", "Locked backups from Drive can be restored with Choose backup file. Saving a backup file yourself still works.", "Safer: only emails from your bank\'s real address are logged. An unknown sender is asked first.", "Safer: the token in Shortcuts can only send. Nata uses its own key to read, once you replace the Apps Script code.", "Safer: Save backup file now locks the whole file with a PIN, and a damaged or altered file can no longer break the app.", "App lock: after 5 wrong PINs you have to wait. Delete all data can also remove your settings, token and PDF passwords."],
 "70":["New: a backup reminder on Home. Your data is only on this phone, so Nata tells you when the last backup file is too old. Change how often in Settings.", "Bills can now repeat every 2 weeks, every 3 months or every 6 months.", "Adjust balance can now correct an account without logging spending or income.", "Automatic logging shows when each app last sent something, has a connection test, and tells you on Home if it stops syncing.", "Shorter setup for automatic logging: one automation in Shortcuts for all your apps. Automations you already made keep working."],
 "69":["Fixed: after you pay a card bill, new spending now moves to the next due date even if the statement day is off or the amounts differ by a few rupiah.", "The card shows each bill with its own due date. If one is still listed after you paid it, tap that it is already paid.", "Statement day is explained better: it is the last day on the bill, not the day the email arrives. It is filled in from the e-statement when the date is printed there."],
@@ -1460,6 +1461,8 @@ const mailAddr=f=>{f=String(f||'').toLowerCase().trim();const m=f.match(/<([^<>\
 const MAIL_OK=new Set('bca.co.id dbs.com hsbc.co.id bri.co.id bankmandiri.co.id danamon.co.id telkomsel.com jago.com grab.com go-jek.com gojek.com apple.com'.split(' '));
 /* a sender you once chose an account for is trusted too */
 const mailKnown=k=>MAIL_OK.has(k)||!!AUTO().map[k]||!!(AUTO().trust||{})[k];
+/* the Apps Script adds this to an email from Spam whose sender Gmail could not confirm. Never trusted, whatever was chosen before */
+const isUnv=it=>it.src==='email'&&/\(spam, not verified\)$/.test(it.app||'');
 function srcKey(it){const a=String(it.app||'').toLowerCase();const m=it.src==='email'&&mailAddr(a).match(/@([a-z0-9.-]+)$/);if(m){const p=m[1].split('.');const n=/^(co|ac|or|go|my|web|net)$/.test(p[p.length-2])?3:2;return p.slice(-n).join('.')}return normKey(a)||'lainnya'}
 function parseAmt(s){s=String(s).replace(/\s/g,'');const lc=s.lastIndexOf(','),ld=s.lastIndexOf('.');let dec='';
  if(lc>-1&&ld>-1)dec=lc>ld?',':'.';else{const sep=lc>-1?',':ld>-1?'.':'';if(sep){const cnt=s.split(sep).length-1,tail=s.length-s.lastIndexOf(sep)-1;if(cnt===1&&tail!==3)dec=sep}}
@@ -1493,6 +1496,13 @@ const RULES=[
    const biller=g(/(?:Biller|Company|Merchant(?:\s+Name)?|Product)\s*:\s*([^\n]+)/i);
    const r={type:'exp',cur:normCur(cur),amt:parseAmt(am),date:d?pDate(d[1]):'',srcTail:tail,conf:2,merchant:nm?'Transfer to '+tcase(nm):(biller||ty||'myBCA')};
    if(nm||acc)r.payee={name:nm,acc,type:ty,bank};if(rem)r.remarks=rem;if(/top\s*up/i.test(ty+' '+biller))r.hint='top up';return r}},
+ /* newer layout: no TOTAL line, the amount charged is under the card in Billing and Payment */
+ {name:'Apple receipt',re:/(?:billing\s+and\s+payment|penagihan\s+dan\s+pembayaran)([\s\S]*)/i,
+  f:(m,t)=>{if(!/apple/i.test(t)||!/order\s+id|id\s+pesanan/i.test(t))return null;
+   const M=/(IDR|Rp\.?)\s*([\d.,]*\d)/i,cut=m[1].split(/VAT\s+has|PPN\s+telah|You\s+can\s+turn\s+off/i)[0],pay=cut.match(/(?:\*|•|·|\.){2,}\s*(\d{4})\b[\s|]*(IDR|Rp\.?)\s*([\d.,]*\d)/i),all=[...cut.matchAll(new RegExp(M,'ig'))];if(!all.length)return null;
+   const am=pay?[pay[2],pay[3]]:all[all.length-1].slice(1),head=t.slice(0,m.index),d=head.match(/\d{1,2}\s+[A-Za-z]{3,9}\.?\s+\d{4}/);
+   const it=head.split(/(?:apple\s+account|akun\s+apple|apple\s+id)\s*:?/i).pop().split('\n').map(x=>x.replace(/\|/g,' ').replace(/\S+@\S+/g,'').replace(/(?:\brenews\b|\bdiperpanjang\b).*/i,'').replace(M,'').trim()).find(x=>x.length>1&&!/^(?:https?:|\[|app\s+store$)/i.test(x))||'';
+   return{type:'exp',cat:/in-?app\s+purchase|full\s+game|pembelian\s+dalam\s+app/i.test(head)?'hobby':'subs',cur:normCur(am[0]),amt:parseAmt(am[1]),merchant:'Apple · '+(it.slice(0,60)||'App Store'),last4:pay?pay[1]:'',date:d?pDate(d[0].replace('.','')):'',conf:pay||all.length===1?2:1}}},
  {name:'Apple receipt',re:/(?<![a-z])(?:total|jumlah)\s*[:\-]?\s*(IDR|Rp\.?)\s*([\d.,]+)/i,
   f:(m,t)=>{if(!/apple/i.test(t)||!/receipt|kuitansi|tanda\s+terima|order\s+id|id\s+pesanan|document\s+no|billed\s+to|ditagih/i.test(t))return null;
    const all=[...t.matchAll(/(?<![a-z])(?:total|jumlah)\s*[:\-]?\s*(IDR|Rp\.?)\s*([\d.,]+)/ig)];const tm=all[all.length-1]||m;
@@ -1613,7 +1623,7 @@ async function fetchInbox(manual){if(DEMO)return'off';const A=AUTO();if(!A.on||!
   const q=L('inbox').filter(i=>i.status==='queue').length;if(n||manual)toast(`${n} transactions logged automatically${q?` · ${q} to review`:''}`);return'ok'}
  catch(e){if(!got)syncState('net');if(manual)toast('Couldn\'t connect to the inbox');return got?'err':'net'}finally{fetching=false}}
 function inboxPanel(){const qd=L('inbox').filter(i=>i.status==='queue').sort((a,b)=>b.seq-a.seq);if(!qd.length)return '';
- return `<div class="panel" style="grid-column:1/-1;border:2px solid var(--acc)"><h2>Needs review (${qd.length}) <button class="lnk" data-act="autoSet">Automation settings</button></h2>${qd.slice(0,8).map(i=>{const r=i.r||{};return `<div class="row" style="flex-wrap:wrap">${dot('#e0115f',ini(i.app||i.key))}<span class="grow1"><b>${r.amt?(r.type==='inc'?'+':'−')+fmC(r.amt,r.cur||'IDR'):'?'} ${esc(r.merchant||'')}</b><span>${esc(i.app||i.key)} · ${esc(hideT(i.why))}</span></span><span style="display:flex;gap:6px"><button class="pay" data-act="ibRec" data-id="${esc(i.id)}">Log</button><button class="btn" style="padding:8px 10px;min-height:40px" data-act="ibIgn" data-id="${esc(i.id)}">Ignore</button></span></div>`}).join('')}</div>`}
+ return `<div class="panel" style="grid-column:1/-1;border:2px solid var(--acc)"><h2>Needs review (${qd.length}) <button class="lnk" data-act="autoSet">Automation settings</button></h2>${qd.slice(0,8).map(i=>{const r=i.r||{};return `<div class="row" style="flex-wrap:wrap">${dot('#e0115f',ini(i.app||i.key))}<span class="grow1"><b>${r.amt?(r.type==='inc'?'+':'−')+fmC(r.amt,r.cur||'IDR'):'?'} ${esc(r.merchant||'')}</b>${isUnv(i)?`<span style="white-space:normal">${esc(mailAddr(i.app.replace(/ \(spam, not verified\)$/,''))||'Email')} · ${esc(i.why)}</span>`:`<span>${esc(i.app||i.key)} · ${esc(hideT(i.why))}</span>`}</span><span style="display:flex;gap:6px"><button class="pay" data-act="ibRec" data-id="${esc(i.id)}">Log</button><button class="btn" style="padding:8px 10px;min-height:40px" data-act="ibIgn" data-id="${esc(i.id)}">Ignore</button></span></div>`}).join('')}</div>`}
 function afterTx(x,n,pre,t,id){const A=AUTO(),p={};const m=x.merchant;if(!t&&x.type==='trf'&&x.to&&isLia(S.cards.get(x.to)||{}))markPaid(x.to,+x.amt||0,x.date);
  if(m&&!genMer(m)&&x.type!=='trf'&&((pre&&pre._inbox)||(t&&t.cat!==x.cat)))p.learn={...A.learn,[normKey(m)]:x.cat};
  if(pre&&pre._inbox){const ib=S.inbox.get(pre._inbox);if(ib)put('inbox',{...ib,status:'done',txId:id},true);if(n.remember&&pre._srcKey&&x.acct){if(pre._payCard)p.cardFor={...(A.cardFor||{}),[pre._srcKey]:x.acct};else p.map={...A.map,[pre._srcKey]:x.acct};p.trust={...(A.trust||{}),[pre._srcKey]:true}}}
@@ -1718,12 +1728,14 @@ function known_(addr) {
   var dom = addr.split('@').pop();
   return !!addr && SENDERS.some(function (s) { s = s.toLowerCase(); return s.indexOf('@') > -1 ? addr === s : dom === s || dom.slice(-s.length - 1) === '.' + s; });
 }
-// Email di folder spam hanya dibaca kalau Gmail memastikan tanda tangan (DKIM) domain pengirimnya asli
+// Email di folder spam baru dipercaya kalau Gmail memastikan tanda tangan (DKIM) domain pengirimnya asli.
+// Email terusan punya beberapa header hasil cek. Hanya yang paling atas yang ditulis Gmail sendiri.
 function signed_(m, addr) {
-  var h = String(m.getHeader('Authentication-Results') || '').toLowerCase(), dom = addr.split('@').pop();
+  var head = String(m.getRawContent() || '').split(/\r?\n\r?\n/)[0].replace(/\r?\n[ \t]+/g, ' ');
+  var h = ((head.match(/^Authentication-Results:(.*)$/im) || [])[1] || '').toLowerCase(), dom = addr.split('@').pop();
   if (!/^\s*mx\.google\.com;/.test(h)) return false;
   return (h.match(/dkim=pass[^;]*/g) || []).some(function (x) {
-    var d = (x.match(/header\.(?:i|d)=[^\s;@]*@?([a-z0-9.-]+)/) || [])[1] || '';
+    var d = (x.match(/header\.(?:i|d)=(?:[^\s;@]*@)?([a-z0-9.-]+)/) || [])[1] || '';
     return d.split('.').length > 1 && (d === dom || dom.slice(-d.length - 1) === '.' + d);
   });
 }
@@ -1736,8 +1748,10 @@ function scanEmail() {
     var spam = t.isInSpam();
     t.getMessages().forEach(function (m) {
       var id = m.getId(); if (seen.indexOf(id) > -1) return; seen.push(id);
-      var from = sender_(m.getFrom()); if (!known_(from) || m.isInTrash() || (spam && !signed_(m, from))) return;
+      var from = sender_(m.getFrom()); if (!known_(from) || m.isInTrash()) return;
       var subj = m.getSubject() || ''; if (SKIP_SUBJECT.test(subj)) return;
+      // Tidak lolos cek: tetap dikirim, tapi ditandai supaya Nata bertanya dulu. Lampirannya tidak disimpan
+      if (spam && !signed_(m, from)) { add_('email', m.getFrom() + ' (spam, not verified)', subj + '\n' + m.getPlainBody(), m.getDate().toISOString()); return; }
       var pdfs = '';
       m.getAttachments({ includeInlineImages: false }).forEach(function (a) {
         var nm = a.getName() || 'lampiran.pdf';
@@ -2383,6 +2397,8 @@ function processItem1(it){const id='i'+it.seq;if(S.inbox.has(id))return 0;const 
  const al=appAlias(it);if(al)it={...it,app:al};let r=parseText(text);if(!r&&APP_SRC.test(it.app||''))r=parseText((it.app||'')+'\n'+text);const key=srcKey(it);
  const o={id,seq:+it.seq,at:it.at,app:it.app,src:it.src||'notif',text:text.slice(0,1500),key,r,status:'queue',why:'',...(it.ended?{ended:true}:{})};
  if(o.src!=='email'&&/^(catat|claude|catat cepat|dompetku)$/i.test(String(it.app||'').trim()))return processQuick(o);
+ if(isUnv(o)&&r){const c=r.last4&&cardsAll().find(c=>String(c.last4||'')===r.last4),d=r.date||(o.at?ymd(new Date(o.at)):td());if(c)o.acct=c.id;const dup=c&&r.type&&!r.kind&&r.cur===st().cur&&findDup(r.amt,c.id,d,r.type,'spam','',r.merchant,0);
+  if(dup){o.status='dup';o.txId=dup.id;o.why='Already logged'}else o.why='from Gmail Spam, sender not confirmed';put('inbox',o,true);return 0}
  if(o.src==='email'&&r&&!mailKnown(key)){o.why='Unknown email sender: check before logging';put('inbox',o,true);return 0}
  const pdfs=pdfIds(text);if(o.src==='email'&&mailKnown(key)&&pdfs.length&&!(r&&r.kind==='bill'&&r.amt>0)&&(!r||r.kind==='stmt0'||/e-?statement|lembar\s+tagihan|billing\s+statement|tagihan\s+kartu\s+kredit|credit\s+card\s+statement|estatement|telkomsel\s+ebill/i.test(text.slice(0,400)+' '+(it.app||'')))){o.pdf=pdfs;o.why='Reading e-statement PDF…';put('inbox',o,true);return 0}
  if(o.src!=='email'&&TIP_RE.test(text)&&!/(?:Rp\.?|IDR)\s*\d/i.test(text)){const tp=platOf({note:it.app||''});if(tp)return holdEnd(o,tp,'done')}
@@ -2435,7 +2451,7 @@ function processItem1(it){const id='i'+it.seq;if(S.inbox.has(id))return 0;const 
 function ibRec(el){const i=S.inbox.get(el.dataset.id);if(!i)return;const r=i.r||{};const base=st().cur;
  if(i.pdf&&r.kind!=='bill'){billForm(null,{name:'Credit card bill',freq:'once',on:addD(td(),14),cat:'inst',card:(cardByText(i.text,i.app)||{}).id||'',_inbox:i.id});return}
  if(r.kind==='bill'||r.kind==='stmt0'){billForm(null,{name:'Credit card bill',amt:r.amt||'',freq:'once',on:r.due||addD(td(),14),cat:'inst',card:r.cardId||'',_inbox:i.id});return}
- let pre={type:r.type==='trf'?'exp':(r.type||'exp'),amt:r.amt||0,cur:r.cur||base,rate:r.cur&&r.cur!==base?(rateFor(r.cur)?+rateFor(r.cur).toPrecision(6):''):'',cat:guessCat(r.merchant,r.type,r.hint),acct:i.acct||'',date:r.date||(i.at?ymd(new Date(i.at)):td()),note:r.merchant||'',merchant:r.merchant||'',...(i.at&&ymd(new Date(i.at))===(r.date||ymd(new Date(i.at)))?{time:nowT(new Date(i.at)),tk:'n'}:{}),_inbox:i.id,_srcKey:i.key,_src:i.app||i.key,_payCard:i.payHow==='card',remember:true};
+ let pre={type:r.type==='trf'?'exp':(r.type||'exp'),amt:r.amt||0,cur:r.cur||base,rate:r.cur&&r.cur!==base?(rateFor(r.cur)?+rateFor(r.cur).toPrecision(6):''):'',cat:guessCat(r.merchant,r.type,r.hint),acct:i.acct||'',date:r.date||(i.at?ymd(new Date(i.at)):td()),note:r.merchant||'',merchant:r.merchant||'',...(i.at&&ymd(new Date(i.at))===(r.date||ymd(new Date(i.at)))?{time:nowT(new Date(i.at)),tk:'n'}:{}),_inbox:i.id,_srcKey:isUnv(i)?'':i.key,_src:i.app||i.key,_payCard:i.payHow==='card',remember:true};
  const b=r.type==='exp'||r.kind==='ccpay'?billByAmt(i.amtBase||r.amt,pre.date):null;
  if(r.kind==='ccpay'||b){const c=b?S.cards.get(b.card):cardByText(i.text,i.app);const ia=S.cards.get(i.acct);pre={...pre,type:'trf',to:c?c.id:'',acct:ia&&!isLia(ia)?i.acct:'',note:'Payment · '+(c?c.name:'credit card'),remember:false}}
  else if(TOPUP_KW.test(i.text||'')&&!NOT_TOPUP.test(i.text||'')){const w=walletByText(i.text);const ia=S.cards.get(i.acct);if(ia&&ia.kind==='debit')pre={...pre,type:'trf',to:w?w.id:'',cat:'topup',note:'Top up '+(w?w.name:'e-wallet'),remember:false}}
