@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5VuhotPOqqPRlJD9HZPe3Q9qT+BtZO4nwNSM+4e/xIU=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/ https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' data: blob: https://script.google.com https://script.googleusercontent.com https://open.er-api.com https://api.coingecko.com https://cdn.jsdelivr.net; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-dAqHBiNSTpaUIrtTmGpolI4zfqEawoQb1XbBSq5jsf4=' 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/ https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/ https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' data: blob: https://script.google.com https://script.googleusercontent.com https://open.er-api.com https://api.coingecko.com https://cdn.jsdelivr.net; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -427,12 +427,13 @@ const CH=/-dev(\/|$)/i.test(location.pathname)||/[?&]ch=dev\b/.test(location.sea
 const SK=k=>CH?k.replace(/^dompetku-/,'dompetku-dev-'):k;
 const LOC='en-ID';
 
-const APP_VER=74; // nomor build internal, dipakai untuk membandingkan versi
-const APP_NAME='0.4.6'; // nama versi yang tampil (ditentukan pemilik app)
-const VER_NAMES={31:'0.1.5.1',32:'0.1.5.2',33:'0.1.5.3',34:'0.1.6',35:'0.1.6.1',36:'0.1.7',37:'0.1.8',38:'0.1.8.1',39:'0.1.8.2',40:'0.1.8.3',41:'0.1.8.4',42:'0.1.9',43:'0.1.9.2',44:'0.2',45:'0.2.1',46:'0.2.2',47:'0.2.3',48:'0.2.3.1',49:'0.2.3.2',50:'0.2.4',51:'0.2.5',52:'0.2.6',53:'0.2.7',54:'0.2.7.1',55:'0.2.8',56:'0.2.8.1',57:'0.3',58:'0.3.1',59:'0.3.2',60:'0.3.4',61:'0.3.5',62:'0.3.5.1',63:'0.3.6',64:'0.3.7',65:'0.3.7.1',66:'0.4',67:'0.4.1',68:'0.4.2',69:'0.4.2.1',70:'0.4.3',71:'0.4.4',72:'0.4.5',73:'0.4.5.1',74:'0.4.6'}; // build → nama versi; build lama tampil sebagai angka
+const APP_VER=75; // nomor build internal, dipakai untuk membandingkan versi
+const APP_NAME='0.4.6.1'; // nama versi yang tampil (ditentukan pemilik app)
+const VER_NAMES={31:'0.1.5.1',32:'0.1.5.2',33:'0.1.5.3',34:'0.1.6',35:'0.1.6.1',36:'0.1.7',37:'0.1.8',38:'0.1.8.1',39:'0.1.8.2',40:'0.1.8.3',41:'0.1.8.4',42:'0.1.9',43:'0.1.9.2',44:'0.2',45:'0.2.1',46:'0.2.2',47:'0.2.3',48:'0.2.3.1',49:'0.2.3.2',50:'0.2.4',51:'0.2.5',52:'0.2.6',53:'0.2.7',54:'0.2.7.1',55:'0.2.8',56:'0.2.8.1',57:'0.3',58:'0.3.1',59:'0.3.2',60:'0.3.4',61:'0.3.5',62:'0.3.5.1',63:'0.3.6',64:'0.3.7',65:'0.3.7.1',66:'0.4',67:'0.4.1',68:'0.4.2',69:'0.4.2.1',70:'0.4.3',71:'0.4.4',72:'0.4.5',73:'0.4.5.1',74:'0.4.6',75:'0.4.6.1'}; // build → nama versi; build lama tampil sebagai angka
 const vName=b=>VER_NAMES[b]||String(b);
 // Catatan per versi. Tambahkan entri baru di paling atas setiap rilis, dan naikkan APP_VER.
-const WHATSNEW={"74":["After you save, the numbers and bars on screen move from the old value to the new one, so you can see what changed.", "A new transaction opens its own place in the list and lights up for a moment.", "Quick log shows what it reads part by part while you type: amount, category, account.", "Do sums while logging: tap + or − under the amount, for example 25.000+10.000. The result shows as you type.", "New on Home: your spending next to last period, day by day. Slide your finger over the chart to read any day."],
+const WHATSNEW={"75":["Credit card limit stays matched for longer: a purchase the bank had already taken when you used Match the bank is no longer subtracted again when its message arrives late.", "Reading an e-statement now also corrects purchases in foreign currency to the final amount, adds refunds and cashback, and keeps your limit correction.", "If a bill and Nata still differ, the card shows by how much. Tap it to see what to check.", "Declined and failed payments are not logged. When a purchase is cancelled, its transaction is removed."],
+"74":["After you save, the numbers and bars on screen move from the old value to the new one, so you can see what changed.", "A new transaction opens its own place in the list and lights up for a moment.", "Quick log shows what it reads part by part while you type: amount, category, account.", "Do sums while logging: tap + or − under the amount, for example 25.000+10.000. The result shows as you type.", "New on Home: your spending next to last period, day by day. Slide your finger over the chart to read any day."],
 "73":["Fixed: a bank or Apple email that Gmail put in Spam could be skipped without a word. If its sender can't be confirmed, it now waits in Needs review.", "Apple receipts in the newer layout, such as subscription renewals, are now logged automatically.", "The email fix needs the new Apps Script code. Copy it from Automatic logging in Settings, replace the old code, then choose New version under Manage deployments. Your address and Shortcuts stay the same."],
 "72":["New: Nata spots payments that come back every month, such as subscriptions, and offers to add them as a bill. Tap Not a bill and it won't ask again.", "Tap a category on Home to see its transactions. Activity can now be filtered by category and by account.", "New: Money flow on Home shows where this period's income went, from savings and spending to what is left over.", "The eye button is now at the top of every screen and hides amounts everywhere. Forms, reports and split bills you share still show the real numbers.", "Scan receipt: a receipt is now logged as one transaction with the final total. Items, discounts, tax and the payment line are no longer listed as separate transactions.", "The receipt is cut out of the photo, straightened and read again larger, so small print and long receipts read better.", "The total is checked against the payment, the change and the sum of the items. When they don\'t agree, Nata asks you to check the amount.", "Split bill: discounts printed under each item, weighed items and free items are read correctly."],
 "71":["New: automatic backup to your own Google Drive, once a day when you open Nata and something changed. The whole file is locked with a PIN. Turn it on in Settings.", "Drive backup needs the new Apps Script code. The steps are on the same screen, and your inbox address stays the same.", "Locked backups from Drive can be restored with Choose backup file. Saving a backup file yourself still works.", "Safer: only emails from your bank\'s real address are logged. An unknown sender is asked first.", "Safer: the token in Shortcuts can only send. Nata uses its own key to read, once you replace the Apps Script code.", "Safer: Save backup file now locks the whole file with a PIN, and a damaged or altered file can no longer break the app.", "App lock: after 5 wrong PINs you have to wait. Delete all data can also remove your settings, token and PDF passwords."],
@@ -575,12 +576,23 @@ const spentFor=(id,cm)=>(cm[id]||0)+kids(id).reduce((a,k)=>a+(cm[k]||0),0);
 /* t.ob = already part of the card's opening balance: counts as spending, not as debt again */
 /* one pass over all transactions per data change -> balances + pending per account */
 let BAL=null;
-function balIdx(){const t0=td();if(BAL&&BAL.dv===DV&&BAL.t0===t0&&BAL.m===S.tx&&BAL.n===S.tx.size)return BAL;const v=new Map(),pe=new Map();
- for(const t of S.tx.values()){const a=+t.amt||0;if(t.pending||t.date>t0){if(!t.rwait&&t.acct&&t.type==='exp')pe.set(t.acct,(pe.get(t.acct)||0)+a);continue}
-  if(t.acct&&!t.ob)v.set(t.acct,(v.get(t.acct)||0)+(t.type==='inc'?a:-a));if(t.type==='trf'&&t.to)v.set(t.to,(v.get(t.to)||0)+a)}
- return BAL={dv:DV,t0,m:S.tx,n:S.tx.size,v,pe}}
+function balIdx(){const t0=td();if(BAL&&BAL.dv===DV&&BAL.t0===t0&&BAL.m===S.tx&&BAL.n===S.tx.size)return BAL;const v=new Map(),pe=new Map(),lk=new Map();
+ for(const t of S.tx.values()){const a=+t.amt||0;if(t.lk)lkAdd(lk,t,a);if(t.pending||t.date>t0){if(!t.rwait&&t.acct&&t.type==='exp')pe.set(t.acct,(pe.get(t.acct)||0)+a);continue}
+  if(t.acct&&(!t.ob||t.type==='trf'))v.set(t.acct,(v.get(t.acct)||0)+(t.type==='inc'?a:-a));if(t.type==='trf'&&t.to&&!t.ob)v.set(t.to,(v.get(t.to)||0)+a)}
+ return BAL={dv:DV,t0,m:S.tx,n:S.tx.size,v,pe,lk}}
 function acctVal(c){return (isLia(c)?-(+c.start||0):(+c.start||0))+(balIdx().v.get(c.id)||0)}
 const pendOf=c=>balIdx().pe.get(c.id)||0;
+/* After "Match the bank" the limit is right, whatever Nata had missed. t.lk={c,k,z} = this entry came later but the bank had already counted it in that check (card c, check k; z = the part Nata had too), so it uses up the correction instead of the limit. A new check makes old marks void. t.ob on a transfer = the payment was already in the matched balance of the card it goes to */
+const limChk=c=>c.limTs||c.limAdjAt||'';
+function lkAdd(m,t,a){const k=S.cards.get(t.lk.c),to=t.type==='trf';if(!k||!t.lk.k||limChk(k)!==t.lk.k||t.rwait||(t.ob&&!to))return;const on=S.cards.get(to?t.to:t.acct);if(!on||on.kind!=='credit'||lgRoot(on)!==lgRoot(k))return;m.set(k.id,(m.get(k.id)||0)+(t.type==='exp'?1:-1)*(a-(+t.lk.z||0)))}
+const adjOf=c=>rnd((+c.limAdj||0)-(balIdx().lk.get(c.id)||0));
+/* was it already at the bank when the user matched? day = the matched day, ts = the exact moment (missing in older data) */
+const hadThen=(t,day,ts,ms,st)=>!!day&&(t.date<day||(t.date===day&&(st||(!!ts&&!!ms&&ymd(new Date(ms))===t.date&&ms<=ts))));
+let AT0=0;
+function bankHad(t,o){o=o||{};const pay=t.type==='trf',c=S.cards.get(pay?t.to:t.acct);if(!c||c.kind!=='credit'||t.ob||t.lk||t.grp||t.rwait||t.date>td())return t;const ms=o.ms||AT0,a=+t.amt||0;
+ const own=hadThen(t,c.matchAt,c.matchTs,ms,o.st),g=lgRoot(c),near=k=>{const v=adjOf(k);return t.type==='exp'&&ms&&k.limTs&&ms>k.limTs&&ms-k.limTs<24*HR&&t.date>=k.limAdjAt&&v>0&&Math.abs(v-a)<=a*(t.est?.06:.03)};
+ const l=cardsAll().filter(k=>k.kind==='credit'&&lgRoot(k)===g&&k.limAdjAt&&(hadThen(t,k.limAdjAt,k.limTs,ms,o.st)||near(k))).sort((x,y)=>(y.limTs||0)-(x.limTs||0)||(x.limAdjAt<y.limAdjAt?1:-1))[0];
+ if(l&&(!own||(t.type==='exp'&&(t.pending||adjOf(l)>=a*.97))))return{...t,lk:{c:l.id,k:limChk(l)}};return own&&!t.pending?{...t,ob:true}:t}
 function netWorth(){let acc=0,ast=0,debt=0,cost=0,val=0;cardsAll().forEach(c=>{const v=acctVal(c);if(v<0)debt-=v;else acc+=v});L('assets').forEach(a=>{const v=assetVal(a);if(a.kind==='debt')debt+=v;else{ast+=v;if(+a.cost){cost+=+a.cost;val+=v}}});const rec=debts().tot;debt+=owes().tot;return{acc,ast,debt,rec,total:acc+ast+rec-debt,pl:val-cost,cost}}
 function nextDay(day){const n=new Date();let y=n.getFullYear(),m=n.getMonth();let d=new Date(y,m,Math.min(day,dim(y,m)));if(ymd(d)<td())d=new Date(y,m+1,Math.min(day,dim(y,m+1)));return ymd(d)}
 /* how a bill repeats: monthly, m3/m6 (every 3 or 6 months, b.month is one of its months), yearly, w2 (every 2 weeks, counted from the first due date b.on) or once */
@@ -607,7 +619,7 @@ function cardEst0(){const t0=td(),l=cardsAll().filter(c=>c.kind==='credit'&&+c.d
   for(let i=0;i<3&&st.some(b=>Math.abs(dd(b.on,d))<15);i++){d=next(d,c);mv=true}
   let p='';if(+c.cut){const x=pd(d),y=x.getFullYear(),m=x.getMonth(),q=n=>ymd(new Date(y,n,Math.min(+c.cut,dim(y,n))));p=q(m)<d?q(m):q(m-1);if(dd(d,p)<13)p=''}
   return[c.id,{c,d,mv,p,from:addD(d,-18),new:0,pay:0,ev:[],paid:false,amt:rnd(-acctVal(c)-st.reduce((a,b)=>a+(isPaid(b,'once')?0:Math.max(0,(+b.amt||0)-(+b.paidAmt||0))),0))}]}));
- const far=addD(t0,-60);for(const t of S.tx.values()){if(t.pending||t.date>t0)continue;const o=I.get(t.acct),q=t.type==='trf'&&I.get(t.to);if(t.date>far){if(o&&!t.ob)o.ev.push([t.date,(t.type==='inc'?-1:1)*(+t.amt||0)]);if(q)q.ev.push([t.date,-(+t.amt||0),1])}if(o&&!t.ob&&t.type!=='inc'&&o.p&&t.date>o.p)o.new+=+t.amt||0;if(q){if(t.date>=q.from)q.paid=true;if(q.p&&t.date>q.p)q.pay+=+t.amt||0}}
+ const far=addD(t0,-60);for(const t of S.tx.values()){if(t.pending||t.date>t0)continue;const o=I.get(t.acct),q=t.type==='trf'&&I.get(t.to);if(t.date>far){if(o&&!t.ob)o.ev.push([t.date,(t.type==='inc'?-1:1)*(+t.amt||0)]);if(q&&!t.ob)q.ev.push([t.date,-(+t.amt||0),1])}if(o&&!t.ob&&t.type!=='inc'&&o.p&&t.date>o.p)o.new+=+t.amt||0;if(q){if(t.date>=q.from)q.paid=true;if(q.p&&t.date>q.p&&!t.ob)q.pay+=+t.amt||0}}
  const out=[];for(const o of I.values()){if(!(o.amt>0))continue;let late=0;if(!o.mv){late=o.p?(o.p<=t0?Math.min(o.amt,rnd(o.new)):0):o.paid?o.amt:0;const left=o.amt-late;if(o.c.paidDue===o.d||billPaid(o)||(o.pay>0&&left<=.02*(left+o.pay)))late=o.amt}
   if(o.amt-late>0)out.push({c:o.c,d:o.d,amt:rnd(o.amt-late),cur:!o.mv});if(late>0)out.push({c:o.c,d:next(o.d,o.c),amt:late})}
  return out}
@@ -737,7 +749,7 @@ function vsAt(d,i){const a=d.a[Math.min(i,d.a.length-1)],b=d.b[Math.min(i,d.m-1)
 
 /* ---------- rows ---------- */
 function txRow(t){const c=t.type==='trf'?(CAT[t.cat]&&CAT[t.cat].t==='trf'?CAT[t.cat]:CAT.trf):cat(t.cat);const parts=[];if(t.type==='trf')parts.push((t.cat==='repay'||t.cat==='borrow')&&t.who?`${t.who} → ${accName(t.to)||'no account'}`:t.cat==='payback'&&t.who?`${accName(t.acct)||'no account'} → ${t.who}`:t.cat==='lend'?`${accName(t.acct)||'no account'} → ${t.split&&t.split[0]?t.split[0].n:'?'}`:`${accName(t.acct)||'?'} → ${accName(t.to)||'?'}`);else{parts.push(c.pn?c.pn+' › '+c.n:c.n);if(accName(t.acct))parts.push(accName(t.acct))}
- if(t.ev&&t.type==='exp'&&S.events.has(t.ev))parts.push(S.events.get(t.ev).name);if(t.lent&&t.type==='exp')parts.push('your share '+fm(xp(t)));if(t.ocur)parts.push(fmC(t.oamt,t.ocur));if(t.inst)parts.push('installment '+t.inst);if(t.ob)parts.push('in opening balance');{const pl=platOf(t),ac=S.cards.get(t.acct);if(pl&&t.type==='exp'&&ac&&walletPlat(ac)!==pl)parts.push('at '+pl)}if(t.rwait)parts.push('recurring · awaiting confirmation');else if(t.hold&&t.pending)parts.push('on hold · not counted yet');else if(t.autoSettled)parts.push('auto-confirmed · rechecked with the e-statement');if(t.via==='stmt')parts.push('from e-statement');else if(t.auto)parts.push(t.est?'automatic · estimated rate':'automatic');if(t.time)parts.push(hm(t.time));
+ if(t.ev&&t.type==='exp'&&S.events.has(t.ev))parts.push(S.events.get(t.ev).name);if(t.lent&&t.type==='exp')parts.push('your share '+fm(xp(t)));if(t.ocur)parts.push(fmC(t.oamt,t.ocur));if(t.inst)parts.push('installment '+t.inst);if(t.ob)parts.push(t.type==='trf'?'already in the matched balance':'in opening balance');if(t.lk&&S.cards.has(t.lk.c)&&limChk(S.cards.get(t.lk.c))===t.lk.k&&!t.lk.z)parts.push('already in the matched limit');{const pl=platOf(t),ac=S.cards.get(t.acct);if(pl&&t.type==='exp'&&ac&&walletPlat(ac)!==pl)parts.push('at '+pl)}if(t.rwait)parts.push('recurring · awaiting confirmation');else if(t.hold&&t.pending)parts.push('on hold · not counted yet');else if(t.autoSettled)parts.push('auto-confirmed · rechecked with the e-statement');if(t.via==='stmt')parts.push('from e-statement');else if(t.auto)parts.push(t.est?'automatic · estimated rate':'automatic');if(t.time)parts.push(hm(t.time));
  const sign=t.type==='exp'?'−':t.type==='inc'?'+':'';const pend=t.rwait?'<span class="chip soon">Waiting</span>':t.pending?'<span class="chip soon">Pending</span>':t.date>td()?'<span class="chip">Scheduled</span>':'';
  return `<button class="row${sel.has(t.id)?' on':''}" data-tx="${esc(t.id)}">${sel.has(t.id)?dot(c.c,'✓'):catDot(t.type==='trf'?(CAT[t.cat]&&CAT[t.cat].t==='trf'?t.cat:'trf'):t.cat,c.c,ini(c.n))}<span class="grow1"><b>${esc(t.note||c.n)}</b><span>${esc(parts.join(' · '))}</span></span><span class="amt ${t.type==='inc'?'in-c':t.type==='trf'?'tr-c':''}">${sign}${fm(t.amt)}${pend?'<br>'+pend:''}</span></button>`}
 function dayKey(t){if(t.time)return t.time;if(!t.ts)return'';const d=new Date(t.ts);return ymd(d)===t.date?nowT(d):''}
@@ -1038,7 +1050,7 @@ function txForm(t,pre){if(t&&t.cat==='lend')return lendForm(t);if(t&&t.cat==='re
   if(id==='f_type'&&!t&&!catEd&&LU.cat[v.type]){const el=$('#f_cat');if(el){el.value=LU.cat[v.type];v.cat=el.value}}
   catChips(v,LU.top[v.type]);const sm=$('#fmSum');if(sm)sm.textContent=[v.date===td()?'Today':v.date===addD(td(),-1)?'Yesterday':v.date?fD(v.date):'',v.time,v.cur,+v.inst>1?v.inst+' months':'',v.rep?(REPS.find(x=>x[0]===v.rep)||[])[1]:'',v.type==='exp'&&v.sp?'split':'',v.type==='exp'&&v.ev&&S.events.has(v.ev)?S.events.get(v.ev).name:'',v.pending?'pending':''].filter(Boolean).join(' · ');if(id==='f_date'&&!t&&!tEd){const el=$('#f_time');if(el)el.value=v.date===dt0?hm(tm0):v.date===td()?hm(nowT()):''}const sh=document.querySelector('#shBody [data-h="sp"]');if(sh){const c=sbLive(sb,v);sh.textContent=c?sbHint(sb,c):splitHint(v,base)}if(id==='f_cur'&&v.cur!==base){const r=rateFor(v.cur);if(r)$('#f_rate').value=String(+r.toPrecision(6));else{fetchRates().then(()=>{const r2=rateFor(v.cur);if(r2&&$('#f_rate')&&!$('#f_rate').value)$('#f_rate').value=String(+r2.toPrecision(6))})}}},
  onSave:n=>{if(!(n.amt>0))return'Enter the amount first';if(n.type==='trf'&&(!n.acct||!n.to||n.acct===n.to))return'Choose two different accounts';if(!n.date)n.date=td();
-  const x={...(t||{}),type:n.type,cat:n.type==='trf'?(!isPk(n.to)&&n.cat&&n.cat!=='trf'&&CAT[n.cat]&&CAT[n.cat].t==='trf'?n.cat:trfCat(n.to)):n.cat,acct:n.acct,date:n.date,note:n.note,pending:n.pending};if(n.time){if(tEd){if(n.time!==hm(x.time)){x.time=n.time;x.tk='u'}}else if(!t){x.time=tDef||!tm0?nowT():tm0;x.tk=tm0?tk0:'m'}}else{delete x.tk;if(t&&t.time===undefined)delete x.time;else x.time=''}if(!n.pending)delete x.rwait;if(t&&n.ob&&n.type==='exp'&&isCredit(n.acct)&&n.date<=td())x.ob=true;else delete x.ob;if(t&&t.askPayee&&(n.type!==t.type||n.cat!==t.cat))delete x.askPayee;if(n.type==='trf')x.to=n.to;else delete x.to;
+  const x={...(t||{}),type:n.type,cat:n.type==='trf'?(!isPk(n.to)&&n.cat&&n.cat!=='trf'&&CAT[n.cat]&&CAT[n.cat].t==='trf'?n.cat:trfCat(n.to)):n.cat,acct:n.acct,date:n.date,note:n.note,pending:n.pending};if(n.time){if(tEd){if(n.time!==hm(x.time)){x.time=n.time;x.tk='u'}}else if(!t){x.time=tDef||!tm0?nowT():tm0;x.tk=tm0?tk0:'m'}}else{delete x.tk;if(t&&t.time===undefined)delete x.time;else x.time=''}if(!n.pending)delete x.rwait;if(t&&n.ob&&n.type==='exp'&&isCredit(n.acct)&&n.date<=td())x.ob=true;else if(!(t&&t.ob&&t.type===n.type&&n.type!=='exp'&&t.acct===n.acct&&(t.to||'')===(n.type==='trf'?n.to:'')))delete x.ob;if(t&&t.askPayee&&(n.type!==t.type||n.cat!==t.cat))delete x.askPayee;if(n.type==='trf')x.to=n.to;else delete x.to;
   if(n.type!=='exp'){delete x.ev;delete x.evA}else if((n.ev||'')!==(x.ev||'')||(!t&&S.events.size)){x.ev=n.ev||'';if(!t&&!evEd&&n.ev)x.evA=true;else delete x.evA}
   if(n.cur&&n.cur!==base){if(!(n.rate>0))return'Enter the rate first';x.oamt=n.amt;x.ocur=n.cur;x.rate=n.rate;x.amt=rnd(n.amt*n.rate)}else{x.amt=n.amt;delete x.oamt;delete x.ocur;delete x.rate}
   if(!(t&&t.grp)){delete x.split;delete x.lent;delete x.spq;delete x.spme;delete x.sbill}const sc=!(t&&t.grp)&&sbLive(sb,n);if(sc){x.sbill=sb;if(sc.l.length){const k=x.amt/n.amt;x.split=sc.l.map(y=>({n:y.n,a:rnd(y.a*k)}));x.lent=Math.min(x.amt,rnd(x.split.reduce((a,y)=>a+y.a,0)));x.spq=n.sp;x.spme=true}}else if(n.type==='exp'&&n.sp&&!(+n.inst>1)&&!(t&&t.grp)){const r=parseSplit(n.sp,n.amt,n.spme);if(r.err)return r.err;const k=x.amt/n.amt;if(r.l.length){x.split=r.l.map(y=>({n:y.n,a:rnd(y.a*k)}));x.lent=Math.min(x.amt,rnd(x.split.reduce((a,y)=>a+y.a,0)));x.spq=n.sp;x.spme=n.spme}}
@@ -1047,7 +1059,7 @@ function txForm(t,pre){if(t&&t.cat==='lend')return lendForm(t);if(t&&t.cat==='re
   if(!t&&N>1&&n.type==='exp'&&isCredit(n.acct)){const grp=gid(),per=rnd(x.amt/N),ids=[];for(let k=0;k<N;k++){const id=grp+'_'+k;ids.push(id);const a=k===N-1?rnd(x.amt-per*(N-1)):per;put('tx',{...x,id,amt:a,oamt:x.oamt?x.oamt/N:undefined,date:addM(n.date,k),time:k?'':x.time,inst:`${k+1}/${N}`,grp,ts:Date.now()+k},true)}
    afterTx(x,n,pre,null,ids[0]);toast(`Installments ${N}× ${fm(per)} logged`,()=>{ids.forEach(i=>del('tx',i,true));render()});return}
   const nid=t?.id||gid();const mer=t?.merchant||pre?.merchant;if(mer)x.merchant=mer;if(t&&t.est&&x.ocur)delete x.est;let rp='';const[rf,re]=(n.rep||'').split(':');if(!t&&RFREQ[rf]){const rid=gid();const r={id:rid,type:x.type,amt:x.amt,cat:x.cat,acct:x.acct,note:x.note||'',freq:rf,every:+re||1,mode:'wait',since:x.date,last:x.date};if(x.type==='trf')r.to=x.to;put('recur',r,true);x.recur=rid;rp=' · '+rLab(r).toLowerCase()}
-  put('tx',{...x,id:nid,ts:t?.ts||Date.now()},true);afterTx(x,n,pre,t,nid);toast(t?'Transaction updated':'Logged: '+fm(x.amt)+rp)},
+  let y={...x,id:nid,ts:t?.ts||Date.now()};if(!t){const ib=pre&&pre._inbox&&S.inbox.get(pre._inbox),im=ib&&Date.parse(ib.at||'')||0;y=bankHad(y,{ms:im&&ymd(new Date(im))===y.date?im:y.time?tMs(y.date,y.time):0})}put('tx',y,true);afterTx(x,n,pre,t,nid);toast(t?'Transaction updated':'Logged: '+fm(x.amt)+rp+(y.lk||(y.ob&&!x.ob)?'. The bank had it when you matched, so the limit stays':''))},
  onDel:t&&(()=>delU('tx',t.id,'Transaction deleted'))});
  if(t&&t.grp)return;const sf=document.querySelector('#shBody .fld[data-k=sp]');if(sf)sf.insertAdjacentHTML('beforeend',`<button type="button" class="btn wide" data-act="sbOpen" style="margin-top:10px">🧾 ${sb?'Edit split bill':'Split by item, with tax'}</button>`);
  F.sbOpen=()=>{const n=readForm(),live=sbLive(sb,n),o={...n,_tEd:tEd,_evEd:evEd};if(!tEd)o.time=n.time===hm(tm0)?(tDef?'':tm0):n.date===td()?'':n.time;
@@ -1355,7 +1367,7 @@ const DATE_RE=/^\d{4}-\d\d-\d\d$/,TXT_BAD=/[<>"'`&]/;
 function recOk(k,o){if(!o||typeof o!=='object'||Array.isArray(o)||!['string','number'].includes(typeof o.id)||!String(o.id)||String(o.id).length>200||TXT_BAD.test(o.id))return null;
  const req=f=>typeof o[f]==='string'&&DATE_RE.test(o[f]),opt=f=>o[f]==null||typeof o[f]==='string'&&!TXT_BAD.test(o[f]),num=f=>o[f]==null||typeof o[f]!=='object'&&isFinite(+o[f]);
  if(k==='tx'&&!(req('date')&&num('amt'))||k==='events'&&!(req('s')&&req('e')))return null;
- if(['bills','recur','goals'].includes(k)&&!['on','end','issued','since','deadline','last'].every(opt)||!num('amt')||k==='bills'&&o.paid!=null&&!Array.isArray(o.paid))return null;
+ if(['bills','recur','goals'].includes(k)&&!['on','end','issued','since','deadline','last','cutOn'].every(opt)||!num('amt')||k==='bills'&&o.paid!=null&&!Array.isArray(o.paid))return null;
  if(k==='inbox')return{...o,status:['queue','done','dup','ignored'].includes(o.status)?o.status:'ignored',...(o.recon!=null?{recon:+o.recon||0}:{})};
  if(k==='settings'&&o.id==='main'&&!/^[A-Z]{3}$/.test(o.cur||'')){const{cur,...m}=o;return m}return o}
 function importData(j,sec){let n=0,bad=0,oldA=null,fm0=null,url2=false;KINDS.forEach(k=>{const src=j[k];if(!src||typeof src!=='object')return;Object.values(src).forEach(o=>{o=recOk(k,o);if(!o){bad++;return}if(k==='settings'&&o.id==='auto'){oldA=o;return}if(k==='settings'&&o.id==='main'){fm0=o;return}put(k,o,true);n++})});
@@ -1963,9 +1975,9 @@ function renderCV(){const c=S.cards.get(CV);if(!c){closeCV();return}unname();
  $('#cvMon').textContent=x.toLocaleDateString(LOC,{month:'short',year:'numeric'});
  const mine=L('tx').filter(t=>t.acct===c.id||(t.type==='trf'&&t.to===c.id));const v=acctVal(c);let top='';
  const sign=t=>(t.type==='inc'&&t.acct===c.id)||(t.type==='trf'&&t.to===c.id)?1:-1;
- if(c.kind==='credit'){const li=limInfo(c),lim=li.lim,owed=Math.max(0,-v);const inst=mine.filter(t=>t.grp&&t.date>t0&&t.acct===c.id).reduce((a,t)=>a+(+t.amt||0),0);const pend=mine.filter(t=>t.pending&&t.acct===c.id&&!(t.grp&&t.date>t0)).reduce((a,t)=>a+(+t.amt||0),0);const charges=owed+pend,others=Math.max(0,li.others),adj=+c.limAdj||0,used=charges+inst+others+adj;
+ if(c.kind==='credit'){const li=limInfo(c),lim=li.lim,owed=Math.max(0,-v);const inst=mine.filter(t=>t.grp&&t.date>t0&&t.acct===c.id).reduce((a,t)=>a+(+t.amt||0),0);const pend=mine.filter(t=>t.pending&&t.acct===c.id&&!(t.grp&&t.date>t0)).reduce((a,t)=>a+(+t.amt||0),0);const charges=owed+pend,others=Math.max(0,li.others),adj=adjOf(c),used=charges+inst+others+adj;
   const st=cvStmt(c);let stH='';
-  if(st&&(st.on>=t0||!isPaid(st,'once'))){const pd_=isPaid(st,'once');stH=`<div class="tile wide"><div><span class="mute sm">Statement bill</span><b class="${pd_?'in-c':''}">${fm(st.amt)}</b></div><div style="text-align:end"><b style="font-size:16px">Due ${fD(st.on)}</b><br>${pd_?'<span class="chip ok">Paid off</span>':(+st.paidAmt?'<span class="chip">Paid '+fm(st.paidAmt,1)+'</span> ':'')+status(dd(st.on,t0))}</div></div>`}
+  if(st&&(st.on>=t0||!isPaid(st,'once'))){const pd_=isPaid(st,'once');stH=`<div class="tile wide"><div><span class="mute sm">Statement bill</span><b class="${pd_?'in-c':''}">${fm(st.amt)}</b></div><div style="text-align:end"><b style="font-size:16px">Due ${fD(st.on)}</b><br>${pd_?'<span class="chip ok">Paid off</span>':(+st.paidAmt?'<span class="chip">Paid '+fm(st.paidAmt,1)+'</span> ':'')+status(dd(st.on,t0))}</div></div>`;const sg=stmtGap(c,st);if(sg&&sg.d)stH+=`<button class="btn wide" style="grid-column:1/-1" data-act="stmtWhy" data-id="${esc(st.id)}">${sg.d>0?'Nata is missing '+fm(sg.d):'Nata has '+fm(-sg.d)+' too much'} ›</button>`}
   else if(+c.due){const es=cardEst().filter(e=>e.c.id===c.id);if(!es.length)es.push({d:nextDay(+c.due),amt:owed});stH=es.map((e,i)=>`<div class="tile wide"><div><span class="mute sm">${i?'Next bill':'Current bill'}</span><b>${fm(e.amt)}</b></div><div style="text-align:end"><b style="font-size:16px">Due ${fD(e.d)}</b><br>${e.amt?status(dd(e.d,t0)):'<span class="chip ok">Paid off</span>'}</div></div>${e.cur?`<button class="btn wide" style="grid-column:1/-1" data-act="estPaid" data-id="${esc(c.id)}" data-k="${e.d}">The ${fD(e.d)} bill is already paid</button>`:''}`).join('')}
   top=`<div class="panel cvsum"><span class="mute">Available limit${li.shared?' (shared)':''}</span><div class="cvbig"><span class="num">${lim?fm(lim-used):'—'}</span>${lim?`<span class="chip">${Math.round(used/lim*100)}% used</span>`:''}</div>
   ${lim?`<div class="segbar"><i style="width:${Math.min(100,charges/lim*100)}%;background:var(--ink)"></i><i style="width:${Math.min(100,inst/lim*100)}%;background:#c08a2e"></i>${others?`<i style="width:${Math.min(100,others/lim*100)}%;background:var(--mute)"></i>`:''}${adj>0?`<i style="width:${Math.min(100,adj/lim*100)}%;background:repeating-linear-gradient(135deg,var(--mute) 0 3px,transparent 3px 6px)"></i>`:''}</div><div class="tl" style="font-size:14px"><span><b>${fm(used)}</b> used</span><span>from <b>${fm(lim)}</b></span></div>${adj?`<button class="lnk sm" data-act="cvLim" style="margin-top:4px">Includes limit correction ${adj>0?'+':'−'}${fm(Math.abs(adj))} · edit</button>`:''}`:''}
@@ -2267,8 +2279,8 @@ function recordCCPay(amt,payer,cardId,date,via,inbox){const c=S.cards.get(cardId
  const tr=L('tx').find(t=>t.type==='trf'&&t.to===cardId&&Math.abs((+t.amt||0)-amt)<=1&&Math.abs(dd(t.date,date))<=3);
  if(tr){if(!tr.acct&&payer)put('tx',{...tr,acct:payer},true);return{dup:true,id:tr.id}}
  const ex=L('tx').find(t=>t.type==='exp'&&!t.grp&&Math.abs((+t.amt||0)-amt)<=1&&Math.abs(dd(t.date,date))<=3&&(payer?t.acct===payer:!isLia(S.cards.get(t.acct)||{}))&&(t.auto||CC_WORD.test(t.note||'')));
- if(ex){put('tx',{...ex,type:'trf',to:cardId,cat:'ccpay',note:nm,ccFix:{cat:ex.cat,note:ex.note}},true);markPaid(cardId,amt,date);return{merged:true,id:ex.id}}
- const t={id:gid(),type:'trf',amt,cat:'ccpay',acct:payer||'',to:cardId,date,note:nm,auto:true,via,inbox,ts:Date.now()};put('tx',t,true);markPaid(cardId,amt,date);return{id:t.id}}
+ if(ex){put('tx',bankHad({...ex,type:'trf',to:cardId,cat:'ccpay',note:nm,ccFix:{cat:ex.cat,note:ex.note}}),true);markPaid(cardId,amt,date);return{merged:true,id:ex.id}}
+ const t={id:gid(),type:'trf',amt,cat:'ccpay',acct:payer||'',to:cardId,date,note:nm,auto:true,via,inbox,ts:Date.now()};put('tx',bankHad(t),true);markPaid(cardId,amt,date);return{id:t.id}}
 /* ---------- tagihan Telkomsel Halo (email eBill + PDF Billing Summary halaman 1) ---------- */
 const TEL_RX=/\[Telkomsel\s+eBill\]|ebill@telkomsel|Telkomsel\s+Halo[\s\S]{0,400}Total\s+Tagihan|HALO\s+AND\s+INDIHOME\s+BILLING|BIAYA\s+PENGGUNAAN\s+HALO/i;
 function telParse(t){t=String(t||'');if(!TEL_RX.test(t))return null;
@@ -2353,7 +2365,7 @@ function holdAdd(o,pl,amt,key,text){const A=AUTO();const acct=(A.cardFor||{})[ke
  const prev=L('tx').filter(t=>t.hold&&!t.ended&&(t.pending||t.autoSettled)&&t.plat===pl&&t.acct===acct).sort((a,b)=>(b.heldAt||b.ts||0)-(a.heldAt||a.ts||0)).find(t=>Math.abs(at-(t.heldAt||t.ts||0))<3600e3&&Math.abs((+t.amt||0)-amt)<=amt*0.1);
  if(prev){put('tx',{...prev,amt,date,ts:Date.now(),heldAt:at,pending:true,autoSettled:false,inbox:o.id},true);o.status='dup';o.txId=prev.id;o.why='Hold updated (re-order), not logged twice';put('inbox',o,true);return 0}
  const t={id:gid(),type:'exp',amt,cat:guessCat(text.slice(0,160),'exp')||'trans',acct,date,note:pl+' (funds on hold)',merchant:pl,plat:pl,pending:true,hold:true,heldAt:(o.at&&Date.parse(o.at))||Date.now(),auto:true,via:o.src,key,inbox:o.id,ts:Date.now()};
- if(t.cat==='other')t.cat='trans';if(o.ended)Object.assign(t,{pending:false,ended:true,note:pl});put('tx',t,true);o.status='done';o.txId=t.id;if(o.ended){o.why='Order completed: '+fmR(amt)+' logged';put('inbox',o,true);return 1}o.why='Funds on hold: pending, not counted as spending yet';put('inbox',o,true);return 1}
+ if(t.cat==='other')t.cat='trans';if(o.ended)Object.assign(t,{pending:false,ended:true,note:pl});put('tx',bankHad(t),true);o.status='done';o.txId=t.id;if(o.ended){o.why='Order completed: '+fmR(amt)+' logged';put('inbox',o,true);return 1}o.why='Funds on hold: pending, not counted as spending yet';put('inbox',o,true);return 1}
 /* a finished order can only be cancelled within the hour, so a later cancel never removes an older trip */
 const holdNew=(o,ms)=>Math.abs(((o.at&&Date.parse(o.at))||Date.now())-(+ms||0))<3600e3;
 function holdEnd(o,pl,kind,amt){const hs=(kind==='cancel'?L('tx').filter(t=>t.hold&&(t.pending||t.autoSettled||(t.ended&&holdNew(o,t.heldAt)))&&!t.final&&(!pl||t.plat===pl)).sort((a,b)=>(b.heldAt||b.ts||0)-(a.heldAt||a.ts||0)):holdsOf(pl)).filter(t=>Math.abs(((o.at&&Date.parse(o.at))||Date.now())-(t.heldAt||t.ts||0))<2*864e5);const h=(amt&&hs.find(t=>Math.abs((+t.amt||0)-amt)<=1))||hs[0];o.r={type:'exp',amt:h?h.amt:0,cur:'IDR',merchant:pl+(kind==='cancel'?' · cancelled':' · ended')};
@@ -2451,8 +2463,20 @@ function processQuick(o){const A=AUTO();const fb=A.map[normKey(o.app||'log')]||'
   else if(q.acct&&(q.type!=='trf'||q.to)){const t=quickSave(q,{auto:true,via:'log',key:'log',inbox:sub.id});sub.status='done';sub.txId=t.id;sub.acct=q.acct;sub.why='Quick log: '+q.note+' '+fmR(q.amt);n++}
   else{sub.status='queue';sub.acct='';sub.why='Quick log: pick the account'}put('inbox',sub,true)});return n}
 
+/* a sentence that says the payment itself was declined or cancelled; "if it fails, call us" does not count */
+const FK_IF=/\b(?:jika|bila|apabila|kalau|if|when|in\s+case|unless|should|agar|supaya|hindari|avoid|may|might|can\s+be|bisa|dapat\s+(?:gagal|dibatalkan))\b/i,FK_N=/transaksi|transaction|pembayaran|payment|pembelian|purchase|transfer|top[\s-]?up|status|kartu|\bcard\b|charge|qris|tarik\s+tunai|withdraw|debe?t/i,
+ FK_F=/\b(?:ditolak|gagal|tidak\s+berhasil|(?:tidak|belum)\s+(?:dapat|bisa)\s+diproses|declined|rejected|unsuccessful|failed|not\s+(?:successful|approved)|could\s*(?:not|n't)\s+be)\b/i,FK_C=/\b(?:dibatalkan|di-?reversal|cancell?ed|reversed|reversal|void(?:ed)?)\b/i,FK_OK=/\b(?:berhasil|sukses|successful(?:ly)?)\b/i;
+function failKind(t){let f=false,c=false,ok=false;for(const x of String(t||'').split(/\n+|[.!?;](?=\s|$)/)){const F=FK_F.test(x),C=FK_C.test(x);if(F||C){if(FK_N.test(x)&&!(FK_IF.test(x)&&!/(?:tidak|belum)\s+bisa/i.test(x))){if(F)f=true;else c=true}}else if(FK_OK.test(x)&&FK_N.test(x)&&!FK_IF.test(x))ok=true}return c&&!f?'cancel':f&&!ok?'fail':''}
+const merW=x=>new Set(String(x||'').toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>3&&!/^(?:toko|indonesia|jakarta|refund|reversal|cashback|transaksi|pembayaran|payment|kartu|kredit|card|pt)$/.test(w))),merEq=(a,b)=>{const B=merW(b);return[...merW(a)].some(w=>B.has(w))};
+/* the bank cancelled a purchase that may be logged already */
+function cancelTx(o,r,key){const d=r.date||(o.at?ymd(new Date(o.at)):td()),c=r.last4&&cardsAll().find(c=>String(c.last4||'')===r.last4),A=AUTO(),ac=c?c.id:A.map[key]||'';o.date=d;if(ac)o.acct=ac;
+ const near=(a,b)=>Math.abs((+a||0)-b)<=Math.max(1,b*.001);let l=r.kind||r.type!=='exp'?[]:L('tx').filter(t=>t.type==='exp'&&t.auto&&!t.grp&&!t.rwait&&(ac?t.acct===ac:t.key===key)&&(r.cur===st().cur?near(t.amt,r.amt):t.ocur===r.cur&&near(t.oamt,r.amt))&&t.date<=addD(d,1)&&dd(d,t.date)<=30);
+ if(l.length>1&&r.merchant){const m=l.filter(t=>merEq(t.merchant||t.note,r.merchant));if(m.length)l=m}
+ if(l.length===1){const t=l[0];S.tx.delete(t.id);saveLocal();o.status='done';o.why='Purchase cancelled: '+(t.note||cat(t.cat).n)+' '+fmR(t.amt)+' removed';put('inbox',o,true);return 1}
+ if(l.length||r.kind){o.why='Cancelled at the bank: check which transaction to delete';put('inbox',o,true);return 0}
+ o.status='ignored';o.why='Cancelled, nothing was logged';put('inbox',o,true);return 0}
 /* every automatic entry takes the time its notification or email arrived */
-function processItem(it){const id='i'+it.seq,had=S.inbox.has(id),n=processItem1(it);if(!had)for(let k=0,i;(i=S.inbox.get(k?id+'_'+k:id));k++)if(i.txId&&(i.status==='done'||i.status==='dup'))stampTx(i.txId,it.at);return n}
+function processItem(it){const id='i'+it.seq,had=S.inbox.has(id);let n;AT0=Date.parse(it.at||'')||0;try{n=processItem1(it)}finally{AT0=0}if(!had)for(let k=0,i;(i=S.inbox.get(k?id+'_'+k:id));k++)if(i.txId&&(i.status==='done'||i.status==='dup'))stampTx(i.txId,it.at);return n}
 function processItem1(it){const id='i'+it.seq;if(S.inbox.has(id))return 0;const text=String(it.text||'');
  if(isTest(it)){put('inbox',{id,seq:+it.seq,at:it.at,app:it.app,src:'notif',text,key:'',status:'ignored',why:'Connection test'},true);return 0}
  const al=appAlias(it);if(al)it={...it,app:al};let r=parseText(text);if(!r&&APP_SRC.test(it.app||''))r=parseText((it.app||'')+'\n'+text);const key=srcKey(it);
@@ -2470,6 +2494,7 @@ function processItem1(it){const id='i'+it.seq;if(S.inbox.has(id))return 0;const 
   if(ra||(CANCEL_RE.test(text)&&!NEWDRV_RE.test(text)))return holdEnd(o,pl,'cancel',ra?parseAmt(ra):0);
   if(NEWDRV_RE.test(text)){o.status='ignored';o.why='Driver changed, order continues';put('inbox',o,true);return 0}}
  if(pl&&!(r&&r.amt)&&DONE_RE.test(text)&&!NOT_DONE.test(text))return holdEnd(o,pl,'done');
+ {const fk=r&&failKind(text);if(fk==='fail'){o.status='ignored';o.why='Declined or failed, not logged';put('inbox',o,true);return 0}if(fk==='cancel')return cancelTx(o,r,key)}
  if(r&&/Transaction\s+Journal|through\s+myBCA/i.test(text)&&/Status\s*:\s*(?:Fail|Gagal|Unsuccess|Reject|Cancel)/i.test(text)){o.status='ignored';o.why='Failed transaction';put('inbox',o,true);return 0}
  if(!r){o.status='ignored';o.why='Not a transaction';put('inbox',o,true);return 0}
  if(!r.payee&&(r.type==='exp'||r.type==='trf')&&r.kind!=='ccpay'&&r.kind!=='bill'&&r.kind!=='stmt0'&&/transfer|kirim|pengiriman|bi-?fast|\bskn\b|\brtgs\b|\bllg\b|send\s+money|sent\s+to|transferred|penerima|beneficiary|recipient|rekening\s+tujuan/i.test(text)&&!/top\s*up|isi\s+saldo|pembayaran\s+kartu|credit\s+card\s+payment|virtual\s+account|\bva\b/i.test(text)){const ps=payeeScan(text);if(ps){r={...r,payee:ps.payee};if(ps.remarks)r.remarks=ps.remarks;if(!r.merchant||/^(?:account\s+transfer|transfer|transfer\s+dana|bi-?fast|online)$/i.test(r.merchant))r.merchant='Transfer to '+(tcase(ps.payee.name)||ps.payee.acc)}}
@@ -2507,7 +2532,7 @@ function processItem1(it){const id='i'+it.seq;if(S.inbox.has(id))return 0;const 
  const dup=findDup(amt,acct,date,r.type,o.src,key,r.merchant,ymd(new Date(o.at||0))===date?Date.parse(o.at):0);if(dup){o.status='dup';o.txId=dup.id;o.why='Already logged';put('inbox',o,true);return 0}
  const t0x={id:gid(),type:r.type,amt,cat:(r.cat&&!AUTO().learn[normKey(r.merchant)])?r.cat:guessCat(r.merchant||text.slice(0,160),r.type,r.hint),acct,date,note:r.merchant||'',merchant:r.merchant||'',auto:true,via:o.src,key,inbox:id,ts:Date.now()};
  let t=t0x;if(r.payee)t=applyPayee(t,r,py);
- if(est){t.oamt=r.amt;t.ocur=r.cur;t.rate=+(amt/r.amt).toPrecision(6);t.est=true}
+ if(est){t.oamt=r.amt;t.ocur=r.cur;t.rate=+(amt/r.amt).toPrecision(6);t.est=true}t=bankHad(t);
  put('tx',t,true);if(oq)holdQDrop(oq,amt,date,t.id);o.status='done';if(r.payee)o.why=py?(py.src?'From '+py.src+' “'+r.remarks+'”: ':'Rule: ')+(py.act==='trf'?'transfer to '+accName(py.to):cat(py.cat||'other').n):'New payee: '+tcase(r.payee.name);o.txId=t.id;put('inbox',o,true);return 1}
 function ibRec(el){const i=S.inbox.get(el.dataset.id);if(!i)return;const r=i.r||{};const base=st().cur;
  if(i.pdf&&r.kind!=='bill'){billForm(null,{name:'Credit card bill',freq:'once',on:addD(td(),14),cat:'inst',card:(cardByText(i.text,i.app)||{}).id||'',_inbox:i.id});return}
@@ -2573,7 +2598,7 @@ function cvAdj(){const c=S.cards.get(CV);if(!c)return;const now=acctVal(c);
   const t={id:gid(),type:d<0?'exp':'inc',amt:Math.abs(d),cat:d<0?n.cat:'oin',acct:c.id,date:td(),note:'Balance adjustment',ts:Date.now()};put('tx',t);toast('Balance adjusted',()=>del('tx',t.id))}})}
 function cvLim(){const c=S.cards.get(CV);if(!c||c.kind!=='credit')return;const li=limInfo(c);
  if(!li.lim){toast('Set the card limit first in Edit card');return cardForm(c)}
- const adj=+c.limAdj||0;
+ const adj=adjOf(c);
  openForm({title:'Adjust available limit',val:{rem:li.rem,how:'adj',cat:'other'},focus:'rem',fields:[
   {k:'rem',t:'money',neg:1,l:'Available limit per bank'+(li.shared?' (shared limit)':'')},
   {k:'how',t:'sel',l:'Log the difference as',o:[['adj','Correction only (not spending)'],['tx','Missed transactions'] ]},
@@ -2584,9 +2609,10 @@ function cvLim(){const c=S.cards.get(CV);if(!c||c.kind!=='credit')return;const l
   ${adj?`<button class="btn" data-act="limAdjReset" style="margin-top:6px;width:100%">Remove active correction (${adj>0?'+':'−'}${fmR(Math.abs(adj))})</button>`:''}`,
   onSave:n=>{const d=rnd(li.rem-(+n.rem||0));if(!d)return'Available limit already matches';
    if(n.how==='tx'){const t={id:gid(),type:d>0?'exp':'inc',amt:Math.abs(d),cat:d>0?(n.cat||'other'):'oin',acct:c.id,date:td(),note:d>0?'Limit adjustment (missed transactions)':'Limit adjustment (refund)',ts:Date.now()};put('tx',t);toast('Available limit matched · '+(d>0?'spending ':'income ')+fm(Math.abs(d)),()=>del('tx',t.id))}
-   else{const old=+c.limAdj||0;put('cards',{...c,limAdj:rnd(old+d),limAdjAt:td()});toast('Available limit matched: '+fm(+n.rem||0),()=>{const cc=S.cards.get(c.id);put('cards',{...cc,limAdj:old})})}}})}
+   else{put('cards',{...c,limAdj:rnd(adj+d),limAdjAt:td(),limTs:Date.now()});toast('Available limit matched: '+fm(+n.rem||0),()=>limBack(c))}}})}
+const limBack=c=>{const x={...S.cards.get(c.id)};['limAdj','limAdjAt','limTs'].forEach(k=>{if(c[k]===undefined)delete x[k];else x[k]=c[k]});put('cards',x)};
 /* makes the card agree with the bank by moving the opening balance (debt) and the limit correction; nothing is logged */
-function cvMatch(){const c=S.cards.get(CV);if(!c||c.kind!=='credit')return;const li=limInfo(c),owed=rnd(-acctVal(c)),fut=pendOf(c),adj=+c.limAdj||0;const row=(a,b)=>`<div class="wrow" style="border:0"><span>${a}</span><b>${b}</b></div>`;
+function cvMatch(){const c=S.cards.get(CV);if(!c||c.kind!=='credit')return;const li=limInfo(c),owed=rnd(-acctVal(c)),fut=pendOf(c),adj=adjOf(c);const row=(a,b)=>`<div class="wrow" style="border:0"><span>${a}</span><b>${b}</b></div>`;
  openForm({title:'Match the bank',val:{owed},focus:'owed',fields:[
   {k:'owed',t:'money',neg:1,l:'Owed now per bank',hint:'Unpaid bill plus new spending. Leave out installments that are not billed yet.'},
   {k:'rem',t:'money',neg:1,l:'Available limit per bank (optional)'+(li.shared?' (shared limit)':''),ph:'Leave empty to skip',show:()=>!!li.lim}],
@@ -2594,15 +2620,16 @@ function cvMatch(){const c=S.cards.get(CV);if(!c||c.kind!=='credit')return;const
   extra:`<div class="panel" style="margin-top:12px;padding:10px 14px"><div class="wrow" style="border:0"><span class="mute sm">In Nata now</span></div>${li.lim?row('Limit'+(li.shared?' (shared)':''),fmR(li.lim)):''}${row('Owed now',fmR(owed))}${row('Pending and future installments',fmR(fut))}${adj?row('Limit correction',(adj>0?'+':'−')+fmR(Math.abs(adj))):''}${li.shared?row('Other cards',fmR(li.others)):''}${li.lim?row('Available limit',fmR(li.rem)):''}</div>
   <p class="sm mute" style="margin-top:10px">This changes what the card owes and your net worth, not your spending or budget. If the limit is still far off, an installment may be missing or have the wrong number of months left.</p>
   <button type="button" class="btn wide" data-act="cvLim" style="margin-top:6px">Log the difference as spending instead</button>`,
-  onSave:n=>{const el=$('#f_rem'),has=li.lim&&el&&el.value.trim()!=='',old={...c},d=rnd((+n.owed||0)-owed);let x={...c};if(d){x.start=rnd((+c.start||0)+d);x.matchAt=td()}
-   put('cards',x,true);if(has){const e=rnd(limInfo(x).rem-(+n.rem||0));if(e){x={...x,limAdj:rnd(adj+e),limAdjAt:td()};if(!x.limAdj){delete x.limAdj;delete x.limAdjAt}put('cards',x,true)}else if(!d){return'Already matches the bank'}}else if(!d)return'Already matches the bank';
-   render();toast(c.name+' matches the bank',()=>put('cards',old))}})}
-function limAdjReset(){const c=S.cards.get(CV);if(!c)return;const old=+c.limAdj||0;closeForm();const n={...c};delete n.limAdj;delete n.limAdjAt;put('cards',n);toast('Limit correction removed',()=>put('cards',{...S.cards.get(c.id),limAdj:old}))}
+  onSave:n=>{const el=$('#f_rem'),has=!!(li.lim&&el&&el.value.trim()!==''),old={...c},d=rnd((+n.owed||0)-owed),now=Date.now();let x={...c},e=0;
+   if(d)x.start=rnd((+c.start||0)+d);if(d||!has){x.matchAt=td();x.matchTs=now}
+   put('cards',x,true);if(has){e=rnd(limInfo(x).rem-(+n.rem||0));x={...x,limAdj:rnd(adjOf(x)+e),limAdjAt:td(),limTs:now};if(!x.limAdj)delete x.limAdj;put('cards',x,true)}
+   if(!d&&!e)return'Already matches the bank';render();toast(c.name+' matches the bank',()=>put('cards',old))}})}
+function limAdjReset(){const c=S.cards.get(CV);if(!c)return;closeForm();const n={...c};delete n.limAdj;delete n.limAdjAt;delete n.limTs;put('cards',n);toast('Limit correction removed',()=>limBack(c))}
 Object.assign(ACT,{cvAdj,cvLim,cvMatch,limAdjReset});
 
 /* ---------- shared (gabungan) credit limit ---------- */
 function lgRoot(c){let x=c,i=0;while(x&&x.kind==='credit'&&x.lgroup&&i<6){const n=S.cards.get(x.lgroup);if(!n||n.kind!=='credit'||n.id===x.id)break;x=n;i++}return x?x.id:c.id}
-const cardUsed=c=>Math.max(0,-acctVal(c))+pendOf(c)+(+c.limAdj||0);
+const cardUsed=c=>Math.max(0,-acctVal(c))+pendOf(c)+adjOf(c);
 function limInfo(c){const g=lgRoot(c);const mem=cardsAll().filter(x=>x.kind==='credit'&&lgRoot(x)===g);const root=S.cards.get(g);
  const lim=+(root&&root.limit)||Math.max(0,...mem.map(x=>+x.limit||0));const used=mem.reduce((a,x)=>a+cardUsed(x),0),own=cardUsed(c);
  return{lim,used,own,others:used-own,rem:lim-used,shared:mem.length>1,mem,root:g}}
@@ -2650,7 +2677,7 @@ function stmtCard(r,text,app){let c=r.last4?liaCards().find(x=>String(x.last4||'
 /* the statement day printed by the bank */
 function cutFrom(id,stmt,due){const c=S.cards.get(id),g=stmt&&due?dd(due,stmt):0;if(c&&c.kind==='credit'&&g>=13&&g<=30&&+c.cut!==pd(stmt).getDate())put('cards',{...c,cut:pd(stmt).getDate()},true)}
 function makeStmtBill(c,r,date){const due=r.due||addD(date,18),bid='st_'+c.id+'_'+due,ex=S.bills.get(bid);
- put('bills',{...(ex||{}),id:bid,name:c.name+' bill '+fD(due,{month:'short',year:'numeric'}),amt:r.amt,freq:'once',on:due,cat:'inst',acct:'',card:c.id,paid:ex?ex.paid||[]:[],paidAmt:ex?+ex.paidAmt||0:0,since:'',minPay:r.min||0,issued:ex?ex.issued:(r.stmt||date),auto:true},true);
+ put('bills',{...(ex||{}),id:bid,name:c.name+' bill '+fD(due,{month:'short',year:'numeric'}),amt:r.amt,freq:'once',on:due,cat:'inst',acct:'',card:c.id,paid:ex?ex.paid||[]:[],paidAmt:ex?+ex.paidAmt||0:0,since:'',minPay:r.min||0,issued:ex?ex.issued:(r.stmt||date),cutOn:r.stmt||(ex&&ex.cutOn)||'',auto:true},true);
  if(c.kind==='credit'&&+c.due!==pd(due).getDate())put('cards',{...S.cards.get(c.id),due:pd(due).getDate()},true);cutFrom(c.id,r.stmt,due);
  let note='';if(r.limit&&c.kind==='credit'){const root=S.cards.get(lgRoot(c));if(root&&+root.limit!==r.limit){put('cards',{...root,limit:r.limit},true);note=' · limit updated to '+fmR(r.limit,1)}}
  return{bid,ex,note}}
@@ -2673,24 +2700,47 @@ function stmtLines(d,sd){const segs=d.segs||[];const rows=[];
   out.push({date,desc:desc.replace(/\s{2,}/g,' ').slice(0,60),amt:parseAmt(a[1]),cr})});
  return out.filter(x=>x.amt>0)}
 function reconcile(c,d,r,bid){if(!c||!d||!d.segs)return{add:0,seen:0};const b=S.bills.get(bid);if(b&&b.recon!=null)return{add:0,seen:0,again:true};
- const sd=r.stmt||(r.due?addD(r.due,-18):td());const lines=stmtLines(d,sd).filter(x=>!x.cr);
- const grp=new Set([c.id]);const used=new Set();let add=0,amtAdd=0,moved=0;
+ const sd=r.stmt||(r.due?addD(r.due,-18):td());const all=stmtLines(d,sd),lines=all.filter(x=>!x.cr),crs=all.filter(x=>x.cr);
+ const grp=new Set([c.id]);const used=new Set(),unk=[];let add=0,amtAdd=0,moved=0,fixed=0,refund=0;
  const mine=L('tx').filter(t=>grp.has(t.acct)&&t.type!=='inc'&&t.type!=='trf');
  const since=+c.start>0?(c.startAt||L('tx').filter(t=>t.acct===c.id).map(t=>t.date).sort()[0]||td()):'';let pre=0;
  for(const x of lines){const isInst=/cicilan|installment|angsuran|\b\d{1,2}\s*\/\s*\d{1,2}\b/i.test(x.desc);
   const xp=platOf({note:x.desc});const tol=t=>Math.max(1,(t.hold&&t.plat&&t.plat===xp?0.35:t.ocur||t.est?0.05:0.005)*x.amt);
   const hit=mine.find(t=>!used.has(t.id)&&Math.abs((+t.amt||0)-x.amt)<=tol(t)&&Math.abs(dd(t.date,x.date))<=(isInst||t.grp?35:5));
-  if(hit){used.add(hit.id);if(hit.hold&&(hit.pending||Math.abs(hit.amt-x.amt)>1))put('tx',{...hit,amt:x.amt,pending:false,final:true,autoSettled:false,note:hit.plat||hit.note},true);continue}
+  if(hit){used.add(hit.id);if(hit.hold&&(hit.pending||Math.abs(hit.amt-x.amt)>1))put('tx',{...hit,amt:x.amt,pending:false,final:true,autoSettled:false,note:hit.plat||hit.note},true);else if(!hit.grp&&(hit.est||Math.abs(hit.amt-x.amt)>=1)){stmtFix(c,hit,x.amt,bid);if(Math.abs(hit.amt-x.amt)>=1)fixed++}continue}
   if(since&&x.date<since){pre++;continue}
+  /* bought and given back on the same statement: nothing to log */
+  {const k=crs.find(y=>!y.ok&&Math.abs(y.amt-x.amt)<1&&(merEq(y.desc,x.desc)||/konversi|conversion|cicilan|installment|angsuran/i.test(y.desc))&&!L('tx').some(t=>t.type==='inc'&&t.acct===c.id&&Math.abs((+t.amt||0)-y.amt)<=1&&Math.abs(dd(t.date,y.date))<=10));if(k){k.ok=1;continue}}
   const lp=platOf({note:x.desc});
   const wr=lp&&L('tx').find(t=>t.type==='exp'&&!used.has(t.id)&&t.acct!==c.id&&(S.cards.get(t.acct)||{}).kind==='ewallet'&&Math.abs((+t.amt||0)-x.amt)<=1&&Math.abs(dd(t.date,x.date))<=4&&(platOf(t)===lp||walletPlat(S.cards.get(t.acct))===lp));
-  if(wr){put('tx',{...wr,acct:c.id,movedFrom:wr.acct,stmtMove:bid},true);used.add(wr.id);moved++;continue}
-  const t={id:gid(),type:'exp',amt:x.amt,cat:isInst?'inst':guessCat(x.desc,'exp'),acct:c.id,date:x.date,note:x.desc,merchant:x.desc,auto:true,via:'stmt',key:'stmt',stmt:bid,inbox:'',...(c.matchAt&&x.date<=c.matchAt?{ob:true}:{}),ts:Date.now()};
-  put('tx',t,true);mine.push(t);used.add(t.id);add++;amtAdd+=x.amt}
- let dropped=0;const ds=lines.map(x=>x.date).sort();if(ds.length)L('tx').filter(t=>t.hold&&t.pending&&t.acct===c.id&&!used.has(t.id)&&t.date>=ds[0]&&t.date<=addD(ds[ds.length-1],-3)).forEach(t=>{S.tx.delete(t.id);dropped++});
- if((add||moved||dropped)&&+c.limAdj){const cc={...S.cards.get(c.id)};delete cc.limAdj;delete cc.limAdjAt;put('cards',cc,true)}
- if(b)put('bills',{...b,recon:add+moved},true);return{add,moved,dropped,pre,seen:lines.length,amt:amtAdd}}
-function undoRecon(bid){const l=L('tx').filter(t=>t.stmt===bid);l.forEach(t=>S.tx.delete(t.id));const mv=L('tx').filter(t=>t.stmtMove===bid);mv.forEach(t=>{const n={...t,acct:t.movedFrom};delete n.movedFrom;delete n.stmtMove;put('tx',n,true)});const b=S.bills.get(bid);if(b)put('bills',{...b,recon:0},true);saveLocal();render();return l.length+mv.length}
+  if(wr){put('tx',bankHad({...wr,acct:c.id,movedFrom:wr.acct,stmtMove:bid},{st:1}),true);used.add(wr.id);moved++;continue}
+  const t={id:gid(),type:'exp',amt:x.amt,cat:isInst?'inst':guessCat(x.desc,'exp'),acct:c.id,date:x.date,note:x.desc,merchant:x.desc,auto:true,via:'stmt',key:'stmt',stmt:bid,inbox:'',ts:Date.now()};
+  put('tx',bankHad(t,{st:1}),true);mine.push(t);used.add(t.id);add++;amtAdd+=x.amt}
+ /* money back: refunds and cashback are logged, card payments are left alone, anything unclear is only listed */
+ for(const x of crs){if(x.ok||(since&&x.date<since))continue;const eq=t=>!used.has(t.id)&&Math.abs((+t.amt||0)-x.amt)<=Math.max(1,x.amt*.005);
+  const h=L('tx').find(t=>eq(t)&&((t.type==='inc'&&t.acct===c.id&&Math.abs(dd(t.date,x.date))<=10)||(t.type==='trf'&&t.to===c.id&&Math.abs(dd(t.date,x.date))<=5)));if(h){used.add(h.id);continue}
+  if(!/refund|reversal|retur|pengembalian|cash\s*back|koreksi|\bvoid\b|dibatalkan|cancel/i.test(x.desc)&&!mine.some(t=>merEq(t.merchant||t.note,x.desc)&&(+t.amt||0)>=x.amt-1&&dd(x.date,t.date)>=0&&dd(x.date,t.date)<=90)){unk.push({date:x.date,desc:x.desc,amt:x.amt});continue}
+  const t={id:gid(),type:'inc',amt:x.amt,cat:'oin',acct:c.id,date:x.date,note:x.desc,merchant:x.desc,auto:true,via:'stmt',key:'stmt',stmt:bid,inbox:'',ts:Date.now()};put('tx',bankHad(t,{st:1}),true);used.add(t.id);refund++}
+ let dropped=0;const ds=lines.map(x=>x.date).sort();if(ds.length)L('tx').filter(t=>t.hold&&t.pending&&t.acct===c.id&&!used.has(t.id)&&t.date>=ds[0]&&t.date<=addD(ds[ds.length-1],-3)).forEach(t=>{const k=S.cards.get(c.id),v=adjOf(k);if(v<0&&k.limAdjAt&&t.date<=k.limAdjAt&&!t.lk)put('cards',{...k,limAdj:rnd((+k.limAdj||0)+Math.min(+t.amt||0,-v))},true);S.tx.delete(t.id);saveLocal();dropped++});
+ if((add||moved||dropped)&&+c.limAdj&&!c.limAdjAt){const cc={...S.cards.get(c.id)};delete cc.limAdj;delete cc.limAdjAt;put('cards',cc,true)}
+ const miss=ds.length?mine.filter(t=>S.tx.has(t.id)&&!used.has(t.id)&&!t.pending&&!t.ob&&t.date>=ds[0]&&t.date<=addD(sd,-3)).map(t=>t.id).slice(0,40):[];
+ if(b)put('bills',{...b,recon:add+moved+fixed+refund,miss,unk:unk.slice(0,20)},true);return{add,moved,dropped,pre,fixed,refund,seen:lines.length,amt:amtAdd}}
+const reconNote=r=>(r.fixed?' · '+r.fixed+' amount'+(r.fixed===1?'':'s')+' corrected':'')+(r.refund?' · '+r.refund+' refund'+(r.refund===1?'':'s')+' added':'');
+/* the bank's final amount replaces an estimate. If the card was matched after this purchase, the bank's number already had the difference */
+function stmtFix(c0,t,amt,bid){const c=S.cards.get(c0.id),d=rnd(amt-t.amt),n={...t,amt,fixB:bid,fixW:{amt:t.amt,rate:t.rate,est:t.est,lk:t.lk,lent:t.lent}};delete n.est;if(+t.oamt)n.rate=+(amt/t.oamt).toPrecision(6);if(+t.lent)n.lent=Math.min(+t.lent,amt);
+ const then=(day,ts)=>!!day&&t.date<=day&&(ts?(t.ts||0)<=ts:t.date<day);
+ if(d&&!t.ob&&!t.lk){if(then(c.matchAt,c.matchTs)){put('cards',{...c,start:rnd((+c.start||0)-d)},true);n.fixW.s=d}else{const g=lgRoot(c),k=cardsAll().filter(k=>k.kind==='credit'&&lgRoot(k)===g&&then(k.limAdjAt,k.limTs)).sort((x,y)=>(y.limTs||0)-(x.limTs||0))[0];if(k)n.lk={c:k.id,k:limChk(k),z:t.amt}}}
+ put('tx',n,true)}
+/* what Nata thought the card owed at the end of the statement day, next to the bank's total */
+function stmtGap(c,b){if(!b||!b.cutOn||c.kind!=='credit'||!(+b.amt>0)||(c.startAt&&c.startAt>b.cutOn))return null;const t0=td();let v=-acctVal(c);for(const t of S.tx.values()){if(t.pending||t.date>t0||t.date<=b.cutOn)continue;const a=+t.amt||0;if(t.acct===c.id)v-=t.type==='inc'?-a:a;if(t.type==='trf'&&t.to===c.id)v+=a}
+ const d=rnd(b.amt-v);return{nata:rnd(v),d:Math.abs(d)<1000?0:d}}
+function stmtWhy(el){const b=S.bills.get(el.dataset.id),c=b&&S.cards.get(b.card),g=c&&stmtGap(c,b);if(!g)return;const row=(x,y)=>`<div class="wrow" style="border:0"><span>${x}</span><b>${y}</b></div>`,miss=(Array.isArray(b.miss)?b.miss:[]).map(i=>S.tx.get(i)).filter(t=>t&&t.acct===c.id),unk=Array.isArray(b.unk)?b.unk:[];
+ openForm({title:'Bill and Nata differ',noSave:true,fields:[],extra:`<div class="panel" style="padding:10px 14px">${row('Bill, '+fD(b.cutOn),fm(b.amt))}${row('Nata on that day',fm(g.nata))}${row(g.d>0?'Missing in Nata':'Too much in Nata',fm(Math.abs(g.d)))}</div>
+ ${unk.length?`<h3 style="font-size:17px;margin:14px 0 4px">Money back the bank lists</h3><p class="sm mute" style="margin:0">Nata could not tell if these are refunds or payments, so they are not logged.</p>${unk.map(x=>row(esc(x.desc)+' · '+fD(DATE_RE.test(x.date)?x.date:b.cutOn),fm(x.amt))).join('')}`:''}
+ ${miss.length?`<h3 style="font-size:17px;margin:14px 0 4px">In Nata, not on the bill</h3><p class="sm mute" style="margin:0">Logged twice, cancelled, or on another card? Tap one to change or delete it.</p>${miss.map(txRow).join('')}`:''}
+ <p class="sm mute" style="margin-top:12px">Purchases from the last days before the statement often move to the next bill. Interest, fees and spending without a message are other common reasons.${g.d>0?' If you can\'t find it, use Match the bank on the card.':''}</p>`})}
+Object.assign(ACT,{stmtWhy});
+function undoRecon(bid){const fx=L('tx').filter(t=>t.fixB===bid&&t.fixW);fx.forEach(t=>{const w=t.fixW,n={...t};['amt','rate','est','lk','lent'].forEach(k=>{if(w[k]===undefined)delete n[k];else n[k]=w[k]});delete n.fixB;delete n.fixW;const c=w.s&&S.cards.get(t.acct);if(c)put('cards',{...c,start:rnd((+c.start||0)+(+w.s||0))},true);put('tx',n,true)});const l=L('tx').filter(t=>t.stmt===bid);l.forEach(t=>S.tx.delete(t.id));const mv=L('tx').filter(t=>t.stmtMove===bid);mv.forEach(t=>{const n={...t,acct:t.movedFrom};delete n.movedFrom;delete n.stmtMove;delete n.lk;delete n.ob;put('tx',n,true)});const b=S.bills.get(bid);if(b)put('bills',{...b,recon:0},true);saveLocal();render();return l.length+mv.length+fx.length}
 /* ---------- platform (Gojek / Grab) ---------- */
 const platOf=t=>{const s=String((t.plat||'')+' '+(t.merchant||'')+' '+(t.note||''));return /go-?jek|go\s?(?:ride|car|food|send|mart|box|bluebird)|gopay|midtrans/i.test(s)?'Gojek':/\bgrab/i.test(s)?'Grab':''};
 const walletPlat=c=>c&&c.kind==='ewallet'?(/gopay|gojek/i.test((c.name||'')+' '+(c.bank||''))?'Gojek':/ovo|grab/i.test((c.name||'')+' '+(c.bank||''))?'Grab':''):'';
@@ -2708,7 +2758,7 @@ async function processPdfs(){const A=AUTO();if(!A.url||!A.token)return 0;let n=0
   if(res&&res.r.tel){const b=telBill(res.r,cur.at?ymd(new Date(cur.at)):td());put('inbox',{...cur,r:res.r,status:b.same?'dup':'done',billId:b.id,why:'Telkomsel Halo bill '+fmR(res.r.amt)+', due '+fD(res.r.due)},true);if(!b.same)n++}
   else if(res){const c=stmtCard(res.r,res.text+' '+cur.text,cur.app);const date=cur.at?ymd(new Date(cur.at)):td();
    if(!c){put('inbox',{...cur,r:{...res.r,cardId:''},why:'Bill '+fmR(res.r.amt)+': choose the card'},true);continue}
-   const b=makeStmtBill(c,res.r,date);const rc=reconcile(c,res.d,res.r,b.bid);const rn=(rc.add?' · '+rc.add+' missed transactions added from the e-statement':'')+(rc.moved?' · '+rc.moved+' transactions moved from e-wallet to card':'')+(rc.pre?' · '+rc.pre+' transactions before the card\'s opening balance skipped':'')+(!rc.add&&!rc.moved&&!rc.pre&&rc.seen?' · all transactions match':'');put('inbox',{...cur,r:res.r,status:b.ex?'dup':'done',billId:b.bid,recon:(rc.add||0)+(rc.moved||0),why:c.name+' bill '+fmR(res.r.amt)+', due '+fD(res.r.due)+b.note+rn},true);if(!b.ex||rc.add||rc.moved)n++}
+   const b=makeStmtBill(c,res.r,date);const rc=reconcile(c,res.d,res.r,b.bid);const rn=(rc.add?' · '+rc.add+' missed transactions added from the e-statement':'')+(rc.moved?' · '+rc.moved+' transactions moved from e-wallet to card':'')+(rc.pre?' · '+rc.pre+' transactions before the card\'s opening balance skipped':'')+reconNote(rc)+(!rc.add&&!rc.moved&&!rc.pre&&!rc.fixed&&!rc.refund&&rc.seen?' · all transactions match':'');put('inbox',{...cur,r:res.r,status:b.ex?'dup':'done',billId:b.bid,recon:(rc.add||0)+(rc.moved||0)+(rc.fixed||0)+(rc.refund||0),why:c.name+' bill '+fmR(res.r.amt)+', due '+fD(res.r.due)+b.note+rn},true);if(!b.ex||rc.add||rc.moved||rc.fixed||rc.refund)n++}
   else put('inbox',{...cur,why:locked?'PDF locked: enter the password in Automatic logging':'PDF couldn\'t be read automatically: enter the amount'},true)}
  if(q.length){saveLocal();render()}return n}
 const PW_BANKS=['BCA','DBS','HSBC','BRI / Tokopedia Card','Mandiri','Danamon','CIMB Niaga','OCBC','Telkomsel','Other'];
@@ -2752,7 +2802,7 @@ Object.assign(ACT,{quick:()=>quickForm(),pwBackup,pdfPwSave:()=>{const pw={};PW_
  reconUndo:el=>{const i=S.inbox.get(el.dataset.id);if(!i||!i.billId)return;const n=undoRecon(i.billId);put('inbox',{...i,recon:0,why:String(i.why||'').replace(/ · \d+ transaksi (?:yang terlewat ditambahkan dari e-statement|dipindah dari e-wallet ke kartu)/g,'')+' · corrections undone'},true);saveLocal();closeForm();toast(n+' e-statement corrections undone')},
  pdfMake:()=>{if(!LASTPDF)return;const r={...LASTPDF.r,due:($('#pdfDue')||{}).value||LASTPDF.r.due};const c=LASTPDF.c&&S.cards.get(LASTPDF.c);closeForm();
   if(r.tel){telBill(r,td());render();toast('Telkomsel Halo bill '+fm(r.amt)+', due '+fD(r.due));return}
-  if(c){const b=makeStmtBill(c,r,r.stmt||td());const rc=reconcile(c,LASTPDF.d,r,b.bid);render();toast(c.name+' bill '+fm(r.amt)+' logged'+b.note+(rc.add?' · +'+rc.add+' missed transactions':'')+(rc.moved?' · '+rc.moved+' moved to card':'')+(rc.pre?' · '+rc.pre+' before opening balance skipped':''))}else billForm(null,{name:'Credit card bill',amt:r.amt,freq:'once',on:r.due,cat:'inst',card:''})}});
+  if(c){const b=makeStmtBill(c,r,r.stmt||td());const rc=reconcile(c,LASTPDF.d,r,b.bid);render();toast(c.name+' bill '+fm(r.amt)+' logged'+b.note+(rc.add?' · +'+rc.add+' missed transactions':'')+(rc.moved?' · '+rc.moved+' moved to card':'')+reconNote(rc)+(rc.pre?' · '+rc.pre+' before opening balance skipped':''))}else billForm(null,{name:'Credit card bill',amt:r.amt,freq:'once',on:r.due,cat:'inst',card:''})}});
 
 /* ---------- PDF reader v2: word-level PDFs + scanned PDFs (OCR) ---------- */
 const TESS='https://cdn.jsdelivr.net/npm/';
